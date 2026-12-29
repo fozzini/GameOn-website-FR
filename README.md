@@ -4,6 +4,8 @@
 
 🇫🇷 Page d'accueil d'un marathon de jeux vidéo, avec un formulaire d'inscription contrôlé en JavaScript.
 
+<p dir="rtl">🇸🇦 الصفحة الرئيسية لماراثون ألعاب فيديو، مع نموذج تسجيل يتم التحقق منه بلغة JavaScript.</p>
+
 ## Features
 
 - Sign-up form in a modal window
